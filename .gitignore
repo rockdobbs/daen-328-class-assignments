@@ -21,3 +21,6 @@ daen328_env/
 # Database files
 *.db
 nyc_covid_outcomes.db
+
+# Keys
+bigquery_key.json
