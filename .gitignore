@@ -22,5 +22,13 @@ daen328_env/
 *.db
 nyc_covid_outcomes.db
 
-# Keys
-bigquery_key.json
+# Data files
+*.csv
+assignment-03/data/
+
+# Validation files
+assignment-03/Validation_notebook.ipynb
+
+# Logs
+*log*.txt
+
