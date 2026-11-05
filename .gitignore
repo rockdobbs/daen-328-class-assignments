@@ -32,3 +32,6 @@ assignment-03/Validation_notebook.ipynb
 # Logs
 *log*.txt
 
+# Canvas Submitted items
+*.pdf
+*.docx
