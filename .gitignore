@@ -36,8 +36,9 @@ assignment-03/Validation_notebook.ipynb
 *.pdf
 *.docx
 
+# Environment vars & secrets
+.env
+
 # Assignment 06 Extras
 assignment-06/my_docker_app/
-assignment-06/quotes_app/
-assignment-06/A6_part_b/
 assignment-06/Assignment06_Example_Three_Services/
