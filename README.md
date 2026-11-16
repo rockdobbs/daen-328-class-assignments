@@ -6,12 +6,12 @@ Course assignments and projects.
 
 - Assignment 01 — First Pipeline
 
-- Assignment 02 - Big Query
+- Assignment 02 — Big Query
 
-- Assignment 03 - Employee Data Cleaning & Validation
+- Assignment 03 — Employee Data Cleaning & Validation
 
-- Assignment 04 - PostgreSQL & pgadmin
+- Assignment 04 — PostgreSQL & pgadmin
 
-- Assignment 05 - Load & Serve
+- Assignment 05 — Load & Serve
 
-- Assignment 06 - Docker & Compose
+- Assignment 06 — Docker & Compose
