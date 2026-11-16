@@ -35,6 +35,8 @@ assignment-03/Validation_notebook.ipynb
 # Canvas Submitted items
 *.pdf
 *.docx
+*.png
+*.zip
 
 # Environment vars & secrets
 .env
